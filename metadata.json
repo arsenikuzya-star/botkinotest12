@@ -1,0 +1,9 @@
+
+{
+  "name": "CineBot Admin & Client Dashboard",
+  "description": "A comprehensive movie management and viewing platform simulating a Telegram bot backend and client interface with search, voiceover selection, and ad-gated access.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
